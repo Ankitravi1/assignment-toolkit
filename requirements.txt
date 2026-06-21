@@ -1,0 +1,11 @@
+# Core (always needed)
+python-docx>=1.1.0
+PyYAML>=6.0
+
+# PDF reading (review/humanize an existing PDF)
+PyMuPDF>=1.24.0
+
+# Standalone agent — install only the provider SDK you actually use:
+anthropic>=0.40.0
+# openai>=1.40.0
+# google-generativeai>=0.8.0

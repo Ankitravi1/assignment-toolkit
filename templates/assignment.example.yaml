@@ -1,0 +1,44 @@
+# The assignment "form". Fill in the course and the questions.
+#
+# Each answer can be supplied two ways:
+#   question: "<the exam question>"   -> the agent writes + humanizes it (needs an API key)
+#   body: |                          -> you write the markdown yourself (no model needed)
+#
+# Use `sets:` when the paper is split into SET-I / SET-II; otherwise use a flat `answers:`.
+#
+# Body markdown subset:
+#   ## Sub-heading
+#   plain paragraph
+#   - bullet point
+#   ``` fenced code (kept verbatim) ```
+#   | a | b |   with a |---|---| separator row  -> comparison table
+
+course_name: YOUR COURSE NAME
+course_code: YOUR_CODE
+
+sets:
+  - label: "SET – I"
+    answers:
+      # (A) Let the agent write it from the question:
+      - number: 1
+        marks: 10
+        question: >
+          Define the term and explain its main components with one example.
+
+      # (B) Or hand-write the body yourself (no model call):
+      - number: 2
+        body: |
+          ## What it is
+          A short, plain explanation in your own words goes here. Keep the
+          sentences simple and a little uneven, the way a real first draft reads.
+
+          ## Why it matters
+          - first point, kept short
+          - second point
+
+  - label: "SET – II"
+    answers:
+      - number: 3
+        marks: 10
+        question: >
+          Compare option A and option B and give a suitable example of each.

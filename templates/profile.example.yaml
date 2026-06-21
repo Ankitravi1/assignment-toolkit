@@ -1,0 +1,13 @@
+# Copy this to profile.local.yaml and fill in YOUR details.
+# profile.local.yaml is gitignored, so your real info is never committed.
+
+title: Internal Assignment        # appears centered at the top of the cover page
+author: Your Name                  # written into the document metadata
+
+# Cover-page table rows: [label, value]. Add/remove rows as your institution needs.
+# Do NOT put course name/code here — those live in the assignment form.
+fields:
+  - [Name, Your Name]
+  - [Roll No, Your Roll No]
+  - [Program, Your Program]
+  - [Semester, Your Semester]

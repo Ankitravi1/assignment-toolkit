@@ -1,0 +1,16 @@
+# Secrets and personal data — never commit
+.env
+profile.local.yaml
+*.local.yaml
+
+# Generated assignments / inputs
+*.docx
+*.pdf
+!**/*.example.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env.local
