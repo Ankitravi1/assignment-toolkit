@@ -1,8 +1,8 @@
 {
-  "name": "study-doc-toolkit",
+  "name": "assignment-toolkit",
   "version": "1.0.0",
-  "description": "Draft study answers, review writing for machine-like patterns, rewrite into a plainer human register, and build cleanly formatted DOCX files.",
-  "author": { "name": "study-doc-toolkit contributors" },
+  "description": "Draft assignment answers, review writing for machine-like patterns, rewrite into a plainer human voice, and build cleanly formatted DOCX files.",
+  "author": { "name": "Ankit Ravi" },
   "commands": "./commands",
   "license": "MIT"
 }
